@@ -164,6 +164,11 @@
       "lang": "hu",
       "name": "Magyar",
       "path": "lang/hu.json"
+    },
+    {
+      "lang": "zh-CN",
+      "name": "简体中文",
+      "path": "lang/zh-CN.json"
     }
   ],
   "packs": [
